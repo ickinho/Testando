@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosso Mapa de Aventuras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Nossa Aventura ❤️</h1>
+
+    <div id="mapa">
+        <div id="personagens">
+            <img src="imgs/chibi.png" alt="Nosso casal">
+        </div>
+
+        <div class="casa-tabuleiro" id="ponto1" data-nome="Kroissant" data-x="21%" data-y="30%"></div>
+        <div class="casa-tabuleiro" id="ponto2" data-nome="Vaca Malhada" data-x="28%" data-y="24%"></div>
+        <div class="casa-tabuleiro" id="ponto3" data-nome="Curral hamburgueria" data-x="36%" data-y="21%"></div>
+        <div class="casa-tabuleiro" id="ponto5" data-nome="?" data-x="45%" data-y="18%"></div>
+        <div class="casa-tabuleiro" id="ponto6" data-nome="?" data-x="45%" data-y="18%"></div>
+        <div class="casa-tabuleiro" id="ponto7" data-nome="?" data-x="45%" data-y="18%"></div>
+        </div>
+
+    <div class="controles">
+        <h2 id="display-local"></h2>
+        <button id="btn-avancar">Avançar para o Próximo Local!</button>
+    </div>
+
+    <div id="modal-foto" class="modal escondido">
+        <div class="modal-conteudo">
+            <h2 id="modal-titulo"></h2>
+            <input type="file" id="input-foto" accept="image/*">
+            <img id="preview-foto" src="#" alt="Sua foto" />
+            <button id="btn-salvar-foto">Salvar</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
